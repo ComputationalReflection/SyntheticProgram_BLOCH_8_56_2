@@ -1,0 +1,7 @@
+BLOCH-8.56.2;PACKAGE es.uniovi.reflection.bloch856.NON_COMPLIANT;;PACKAGE_NODE;PACKAGE es.uniovi.reflection.bloch856.NON_COMPLIANT
+BLOCH-8.56.2;PACKAGE java.weird.pack;;PACKAGE_NODE;PACKAGE java.weird.pack
+BLOCH-8.56.2;PACKAGE nohierarchical;;PACKAGE_NODE;PACKAGE nohierarchical
+BLOCH-8.56.2;MODULE es.uniovi.bad.MODULE;;PACKAGE_NODE;MODULE es.uniovi.bad.MODULE
+BLOCH-8.56.2;MODULE java.weird.modul;;PACKAGE_NODE;MODULE java.weird.modul
+BLOCH-8.56.2;MODULE badmodule;;PACKAGE_NODE;MODULE badmodule
+BLOCH-8.56.2;PACKAGE ;;PACKAGE_NODE;PACKAGE 
